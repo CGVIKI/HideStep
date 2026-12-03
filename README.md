@@ -2,8 +2,9 @@ Hide Steps | Hide Sets Addon
 
 --Blender Addon for Step by Step Hiding and Unhide Objects/Faces/Edges/Vertecies in Object or Edit Mode.--
 
-  ✨ A light-weight Add-on, highly compatibility for easyer working in Blender.
-  **Added Function of Step Hides, Custom Hide Sets in Edit Mode and Object Mode, Hide History, **Auto Switch from Object Mode to Edit Mode when switching Hide   Sets
+  ✨ A light-weight incremental Hide/Unhide Add-on, for easier working in Blender. (highly compatibility)
+  **Incremental Hide & Unhide Steps, Added Function of Custom Hide Sets in Edit- & Object Mode, Hide History  
+  --  Auto Switch from Object Mode to Edit Mode when switching Hide Sets**
 
   📦 Version
   Current Version: 2.5 Category: Productivity / Interface
