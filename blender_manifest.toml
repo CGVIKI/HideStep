@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "hide_steps"
+version = "2.5.0"
+name = "Hide Steps"
+tagline = "Track, Restore, and Manage Hide States incrementally"
+maintainer = "Viktor Stankovic"
+type = "add-on"
+support =  https://github.com/CGVIKI/HideStep/issues
+
+tags = ["Scene"]
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
